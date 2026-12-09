@@ -53,15 +53,25 @@ class HomeViewModel(
         }
     }
 
+    // Filter status: "semua", "tersedia", atau "terjual"
+    var filterStatus by mutableStateOf("semua")
+        private set
+
     fun updateKataKunci(kata: String) {
         kataKunci = kata
     }
 
-    // Search: cari berdasarkan nama atau jenis hewan
+    fun updateFilterStatus(status: String) {
+        filterStatus = status
+    }
+
+    // Search: cari berdasarkan nama atau jenis hewan, lalu saring berdasarkan status
     fun cariHewan(daftar: List<DataHewan>): List<DataHewan> {
         return daftar.filter {
-            it.nama.contains(kataKunci, ignoreCase = true) ||
+            val cocokKata = it.nama.contains(kataKunci, ignoreCase = true) ||
                 it.jenis.contains(kataKunci, ignoreCase = true)
+            val cocokStatus = filterStatus == "semua" || it.status == filterStatus
+            cocokKata && cocokStatus
         }
     }
 

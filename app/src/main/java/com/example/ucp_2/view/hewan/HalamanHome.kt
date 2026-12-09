@@ -27,6 +27,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -121,6 +122,19 @@ fun HomeScreen(
                     .fillMaxWidth()
                     .padding(horizontal = 16.dp)
             )
+            val pilihanFilter = listOf("semua", "tersedia", "terjual")
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.padding(horizontal = 4.dp)
+            ) {
+                pilihanFilter.forEach { item ->
+                    RadioButton(
+                        selected = viewModel.filterStatus == item,
+                        onClick = { viewModel.updateFilterStatus(item) }
+                    )
+                    Text(text = item)
+                }
+            }
             HomeBody(
                 statusUiHewan = viewModel.statusUiHewan,
                 cariHewan = viewModel::cariHewan,
