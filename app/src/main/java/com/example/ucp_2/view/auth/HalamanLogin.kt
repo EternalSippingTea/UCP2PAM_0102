@@ -1,4 +1,4 @@
-package com.example.ucp_2.view
+package com.example.ucp_2.view.auth
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -32,7 +32,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ucp_2.R
-import com.example.ucp_2.viewmodel.LoginViewModel
+import com.example.ucp_2.viewmodel.auth.LoginViewModel
 import com.example.ucp_2.viewmodel.PenyediaViewModel
 import kotlinx.coroutines.launch
 

@@ -1,5 +1,6 @@
-package com.example.ucp_2.viewmodel
+package com.example.ucp_2.viewmodel.hewan
 
+import com.example.ucp_2.viewmodel.ambilPesanError
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -7,8 +8,8 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.ucp_2.modeldata.DataHewan
-import com.example.ucp_2.repositori.RepositoryHewan
-import com.example.ucp_2.uicontroller.route.DestinasiDetail
+import com.example.ucp_2.repositori.hewan.RepositoryHewan
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiDetail
 import kotlinx.coroutines.launch
 
 sealed interface StatusUiDetail {

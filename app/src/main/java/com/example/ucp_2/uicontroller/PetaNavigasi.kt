@@ -12,21 +12,21 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.ucp_2.uicontroller.route.DestinasiDetail
-import com.example.ucp_2.uicontroller.route.DestinasiEdit
-import com.example.ucp_2.uicontroller.route.DestinasiEntry
-import com.example.ucp_2.uicontroller.route.DestinasiHome
-import com.example.ucp_2.uicontroller.route.DestinasiLogin
-import com.example.ucp_2.uicontroller.route.DestinasiRegister
-import com.example.ucp_2.view.DetailHewanScreen
-import com.example.ucp_2.view.EditHewanScreen
-import com.example.ucp_2.view.EntryHewanScreen
-import com.example.ucp_2.view.HomeScreen
-import com.example.ucp_2.view.LoadingScreen
-import com.example.ucp_2.view.LoginScreen
-import com.example.ucp_2.view.RegisterScreen
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiDetail
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiEdit
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiEntry
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiHome
+import com.example.ucp_2.uicontroller.route.auth.DestinasiLogin
+import com.example.ucp_2.uicontroller.route.auth.DestinasiRegister
+import com.example.ucp_2.view.hewan.DetailHewanScreen
+import com.example.ucp_2.view.hewan.EditHewanScreen
+import com.example.ucp_2.view.hewan.EntryHewanScreen
+import com.example.ucp_2.view.hewan.HomeScreen
+import com.example.ucp_2.view.hewan.LoadingScreen
+import com.example.ucp_2.view.auth.LoginScreen
+import com.example.ucp_2.view.auth.RegisterScreen
 import com.example.ucp_2.viewmodel.PenyediaViewModel
-import com.example.ucp_2.viewmodel.SessionViewModel
+import com.example.ucp_2.viewmodel.auth.SessionViewModel
 
 @Composable
 fun TernakApp(

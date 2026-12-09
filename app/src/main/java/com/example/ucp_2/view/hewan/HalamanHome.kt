@@ -1,5 +1,6 @@
-package com.example.ucp_2.view
+package com.example.ucp_2.view.hewan
 
+import com.example.ucp_2.view.TernakTopAppBar
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -46,10 +47,10 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ucp_2.R
 import com.example.ucp_2.modeldata.DataHewan
-import com.example.ucp_2.uicontroller.route.DestinasiHome
-import com.example.ucp_2.viewmodel.HomeViewModel
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiHome
+import com.example.ucp_2.viewmodel.hewan.HomeViewModel
 import com.example.ucp_2.viewmodel.PenyediaViewModel
-import com.example.ucp_2.viewmodel.StatusUiHewan
+import com.example.ucp_2.viewmodel.hewan.StatusUiHewan
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)

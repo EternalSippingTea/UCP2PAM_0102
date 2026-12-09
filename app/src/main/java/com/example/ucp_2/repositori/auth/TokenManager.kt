@@ -1,4 +1,4 @@
-package com.example.ucp_2.repositori
+package com.example.ucp_2.repositori.auth
 
 import android.content.Context
 import androidx.datastore.core.DataStore

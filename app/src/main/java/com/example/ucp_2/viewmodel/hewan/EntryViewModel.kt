@@ -1,5 +1,6 @@
-package com.example.ucp_2.viewmodel
+package com.example.ucp_2.viewmodel.hewan
 
+import com.example.ucp_2.viewmodel.ambilPesanError
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -8,7 +9,7 @@ import com.example.ucp_2.modeldata.DetailHewan
 import com.example.ucp_2.modeldata.UIStateHewan
 import com.example.ucp_2.modeldata.cekInput
 import com.example.ucp_2.modeldata.toHewanRequest
-import com.example.ucp_2.repositori.RepositoryHewan
+import com.example.ucp_2.repositori.hewan.RepositoryHewan
 
 class EntryViewModel(private val repositoryHewan: RepositoryHewan) : ViewModel() {
     var uiStateHewan by mutableStateOf(UIStateHewan())

@@ -1,11 +1,12 @@
-package com.example.ucp_2.viewmodel
+package com.example.ucp_2.viewmodel.auth
 
+import com.example.ucp_2.viewmodel.ambilPesanError
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import com.example.ucp_2.modeldata.UIStateLogin
-import com.example.ucp_2.repositori.RepositoryAuth
+import com.example.ucp_2.repositori.auth.RepositoryAuth
 
 class LoginViewModel(private val repositoryAuth: RepositoryAuth) : ViewModel() {
     var uiState by mutableStateOf(UIStateLogin())

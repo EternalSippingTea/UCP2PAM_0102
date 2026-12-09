@@ -1,5 +1,6 @@
-package com.example.ucp_2.view
+package com.example.ucp_2.view.hewan
 
+import com.example.ucp_2.view.TernakTopAppBar
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -41,8 +42,8 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ucp_2.R
 import com.example.ucp_2.modeldata.DetailHewan
 import com.example.ucp_2.modeldata.UIStateHewan
-import com.example.ucp_2.uicontroller.route.DestinasiEntry
-import com.example.ucp_2.viewmodel.EntryViewModel
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiEntry
+import com.example.ucp_2.viewmodel.hewan.EntryViewModel
 import com.example.ucp_2.viewmodel.PenyediaViewModel
 import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat

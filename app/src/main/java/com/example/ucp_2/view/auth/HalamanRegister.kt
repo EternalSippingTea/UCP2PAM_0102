@@ -1,5 +1,6 @@
-package com.example.ucp_2.view
+package com.example.ucp_2.view.auth
 
+import com.example.ucp_2.view.TernakTopAppBar
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -30,9 +31,9 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ucp_2.R
-import com.example.ucp_2.uicontroller.route.DestinasiRegister
+import com.example.ucp_2.uicontroller.route.auth.DestinasiRegister
 import com.example.ucp_2.viewmodel.PenyediaViewModel
-import com.example.ucp_2.viewmodel.RegisterViewModel
+import com.example.ucp_2.viewmodel.auth.RegisterViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)

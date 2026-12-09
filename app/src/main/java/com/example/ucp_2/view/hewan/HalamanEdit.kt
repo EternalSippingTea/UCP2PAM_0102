@@ -1,5 +1,6 @@
-package com.example.ucp_2.view
+package com.example.ucp_2.view.hewan
 
+import com.example.ucp_2.view.TernakTopAppBar
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -11,8 +12,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.ucp_2.uicontroller.route.DestinasiEdit
-import com.example.ucp_2.viewmodel.EditViewModel
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiEdit
+import com.example.ucp_2.viewmodel.hewan.EditViewModel
 import com.example.ucp_2.viewmodel.PenyediaViewModel
 import kotlinx.coroutines.launch
 

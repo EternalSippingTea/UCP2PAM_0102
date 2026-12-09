@@ -1,5 +1,6 @@
-package com.example.ucp_2.uicontroller.route
+package com.example.ucp_2.uicontroller.route.hewan
 
+import com.example.ucp_2.uicontroller.route.DestinasiNavigasi
 import com.example.ucp_2.R
 
 object DestinasiEntry : DestinasiNavigasi {

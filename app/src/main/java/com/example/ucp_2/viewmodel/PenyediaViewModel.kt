@@ -1,5 +1,12 @@
 package com.example.ucp_2.viewmodel
 
+import com.example.ucp_2.viewmodel.auth.LoginViewModel
+import com.example.ucp_2.viewmodel.auth.RegisterViewModel
+import com.example.ucp_2.viewmodel.auth.SessionViewModel
+import com.example.ucp_2.viewmodel.hewan.DetailViewModel
+import com.example.ucp_2.viewmodel.hewan.EditViewModel
+import com.example.ucp_2.viewmodel.hewan.EntryViewModel
+import com.example.ucp_2.viewmodel.hewan.HomeViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewmodel.CreationExtras

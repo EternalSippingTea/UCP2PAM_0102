@@ -1,5 +1,6 @@
-package com.example.ucp_2.viewmodel
+package com.example.ucp_2.viewmodel.hewan
 
+import com.example.ucp_2.viewmodel.ambilPesanError
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -11,8 +12,8 @@ import com.example.ucp_2.modeldata.UIStateHewan
 import com.example.ucp_2.modeldata.cekInput
 import com.example.ucp_2.modeldata.toHewanRequest
 import com.example.ucp_2.modeldata.toUiStateHewan
-import com.example.ucp_2.repositori.RepositoryHewan
-import com.example.ucp_2.uicontroller.route.DestinasiEdit
+import com.example.ucp_2.repositori.hewan.RepositoryHewan
+import com.example.ucp_2.uicontroller.route.hewan.DestinasiEdit
 import kotlinx.coroutines.launch
 
 class EditViewModel(

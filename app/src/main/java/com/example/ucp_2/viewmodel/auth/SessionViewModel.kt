@@ -1,8 +1,8 @@
-package com.example.ucp_2.viewmodel
+package com.example.ucp_2.viewmodel.auth
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.ucp_2.repositori.RepositoryAuth
+import com.example.ucp_2.repositori.auth.RepositoryAuth
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map

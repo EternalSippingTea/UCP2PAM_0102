@@ -1,13 +1,14 @@
-package com.example.ucp_2.viewmodel
+package com.example.ucp_2.viewmodel.hewan
 
+import com.example.ucp_2.viewmodel.ambilPesanError
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.ucp_2.modeldata.DataHewan
-import com.example.ucp_2.repositori.RepositoryAuth
-import com.example.ucp_2.repositori.RepositoryHewan
+import com.example.ucp_2.repositori.auth.RepositoryAuth
+import com.example.ucp_2.repositori.hewan.RepositoryHewan
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn

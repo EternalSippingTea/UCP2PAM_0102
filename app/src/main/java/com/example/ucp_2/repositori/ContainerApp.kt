@@ -1,5 +1,10 @@
 package com.example.ucp_2.repositori
 
+import com.example.ucp_2.repositori.auth.JaringanRepositoryAuth
+import com.example.ucp_2.repositori.auth.RepositoryAuth
+import com.example.ucp_2.repositori.auth.TokenManager
+import com.example.ucp_2.repositori.hewan.JaringanRepositoryHewan
+import com.example.ucp_2.repositori.hewan.RepositoryHewan
 import android.app.Application
 import android.content.Context
 import com.example.ucp_2.apiservice.ServiceApiTernak

@@ -1,5 +1,6 @@
-package com.example.ucp_2.repositori
+package com.example.ucp_2.repositori.hewan
 
+import com.example.ucp_2.repositori.auth.TokenManager
 import com.example.ucp_2.apiservice.ServiceApiTernak
 import com.example.ucp_2.modeldata.DataHewan
 import com.example.ucp_2.modeldata.HewanRequest

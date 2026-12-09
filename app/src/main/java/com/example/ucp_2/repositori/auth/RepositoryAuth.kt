@@ -1,4 +1,4 @@
-package com.example.ucp_2.repositori
+package com.example.ucp_2.repositori.auth
 
 import com.example.ucp_2.apiservice.ServiceApiTernak
 import com.example.ucp_2.modeldata.LoginRequest
