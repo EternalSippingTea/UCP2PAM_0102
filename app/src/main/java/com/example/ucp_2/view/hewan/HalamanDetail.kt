@@ -178,7 +178,7 @@ fun DetailDataHewan(
             BarisDetailData(labelResID = R.string.nama1, itemDetail = hewan.nama)
             BarisDetailData(labelResID = R.string.jenis1, itemDetail = hewan.jenis)
             BarisDetailData(labelResID = R.string.tanggal_lahir, itemDetail = hewan.tanggalLahir ?: "-")
-            BarisDetailData(labelResID = R.string.harga1, itemDetail = "Rp ${hewan.harga}")
+            BarisDetailData(labelResID = R.string.harga1, itemDetail = formatHarga(hewan.harga))
             BarisDetailData(labelResID = R.string.status, itemDetail = hewan.status)
         }
     }

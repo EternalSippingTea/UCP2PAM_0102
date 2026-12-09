@@ -43,6 +43,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import java.text.NumberFormat
+import java.util.Locale
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ucp_2.R
@@ -275,10 +277,15 @@ fun ItemHewan(
                 style = MaterialTheme.typography.titleMedium
             )
             Text(
-                text = "Rp ${hewan.harga}",
+                text = formatHarga(hewan.harga),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold
             )
         }
     }
+}
+
+// contoh: 15000000 -> 15.000.000
+fun formatHarga(harga: Int): String {
+    return NumberFormat.getNumberInstance(Locale.forLanguageTag("id-ID")).format(harga)
 }
