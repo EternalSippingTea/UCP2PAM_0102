@@ -72,3 +72,13 @@ dependencies {
     // Penyimpanan token JWT
     implementation(libs.datastore.preferences)
 }
+
+// Jalankan "adb reverse tcp:3000 tcp:3000" otomatis setiap build,
+// supaya HP bisa mengakses backend di localhost:3000 lewat kabel USB.
+// Kalau HP tidak terhubung, perintah ini gagal tapi build tetap lanjut.
+val adbPath = androidComponents.sdkComponents.adb.get().asFile.absolutePath
+val adbReverse = tasks.register<Exec>("adbReverse") {
+    commandLine(adbPath, "reverse", "tcp:3000", "tcp:3000")
+    isIgnoreExitValue = true
+}
+tasks.named("preBuild") { dependsOn(adbReverse) }
