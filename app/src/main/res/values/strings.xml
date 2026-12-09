@@ -1,3 +1,56 @@
 <resources>
-    <string name="app_name">UCP_2</string>
+    <string name="app_name">TernakKU</string>
+
+    <!-- Judul halaman -->
+    <string name="login">Masuk</string>
+    <string name="register">Daftar</string>
+    <string name="home">Katalog Ternak</string>
+    <string name="entry_hewan">Tambah Hewan</string>
+    <string name="detail_hewan">Detail Hewan</string>
+    <string name="edit_hewan">Edit Hewan</string>
+
+    <!-- Login & Register -->
+    <string name="login_subtitle">Masuk untuk mengelola katalog ternak</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="belum_punya_akun">Belum punya akun?</string>
+    <string name="aturan_register">Username minimal 3 karakter tanpa spasi, password minimal 8 karakter</string>
+    <string name="register_berhasil">Registrasi Berhasil</string>
+    <string name="silakan_login">Silakan login dengan akun yang baru dibuat</string>
+
+    <!-- Home -->
+    <string name="halo">Halo, %1$s</string>
+    <string name="cari">Cari nama atau jenis hewan</string>
+    <string name="data_kosong">Data hewan tidak ditemukan</string>
+    <string name="refresh">Muat ulang</string>
+    <string name="logout">Keluar</string>
+    <string name="tanya_logout">Apakah Anda yakin ingin keluar?</string>
+    <string name="loading">Memuat data…</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="retry">Coba Lagi</string>
+
+    <!-- Form hewan -->
+    <string name="nama">Nama Hewan*</string>
+    <string name="jenis">Jenis Hewan*</string>
+    <string name="harga">Harga*</string>
+    <string name="pilih_tanggal">Pilih Tanggal Lahir</string>
+    <string name="tanggal_lahir">Tanggal Lahir</string>
+    <string name="status">Status</string>
+    <string name="required_field">*wajib diisi</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="ok">OK</string>
+    <string name="batal">Batal</string>
+
+    <!-- Detail -->
+    <string name="nama1">Nama</string>
+    <string name="jenis1">Jenis</string>
+    <string name="harga1">Harga</string>
+    <string name="update">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="attention">Perhatian!</string>
+    <string name="tanya_hapus">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="back">Kembali</string>
 </resources>
